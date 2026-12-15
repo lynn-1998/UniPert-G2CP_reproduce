@@ -1,6 +1,6 @@
 # UniPert-G2CP_reproduce
 
-This repository present code and analysis pipelines for reproducing the experiments, figures, and computational analyses presented in the UniPert–G2CP study. For a user-friendly inference-oriented UniPert framework, please refer to [the official UniPert repository](https://github.com/lynn-1998/UniPert)。
+This repository present code and analysis pipelines for reproducing the experiments, figures, and computational analyses presented in the UniPert–G2CP study. For a user-friendly inference-oriented UniPert framework, please refer to [the official UniPert repository](https://github.com/lynn-1998/UniPert).
 
 ## Repository Structure
 
