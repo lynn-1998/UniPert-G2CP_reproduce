@@ -33,4 +33,4 @@ UniPert-G2CP_reproduce/
 
 ## Data and Checkpoints
 
-Datasets, pretrained models, and intermediate results are distributed separately via [Zenodo](https://doi.org/10.5281/zenodo.20355906).
+Datasets, pretrained models, and intermediate results are distributed separately via [Zenodo](https://zenodo.org/records/24303059).
